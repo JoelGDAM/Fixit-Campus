@@ -1,0 +1,138 @@
+nov 13, 2026 12:11:11 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 2: FIX-021
+nov 13, 2026 12:11:11 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:11:11 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 3: FIX-022
+nov 13, 2026 12:11:11 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:11:11 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Importación de Excel finalizada.
+nov 13, 2026 12:12:49 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 2: FIX-021
+nov 13, 2026 12:12:49 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:12:49 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 3: FIX-022
+nov 13, 2026 12:12:49 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:12:49 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Importación de Excel finalizada.
+nov 13, 2026 12:14:31 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 2: FIX-021
+nov 13, 2026 12:14:31 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:14:31 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 3: FIX-022
+nov 13, 2026 12:14:31 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:14:31 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Importación de Excel finalizada.
+nov 13, 2026 12:15:33 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Documento Word generado correctamente.
+nov 13, 2026 12:18:18 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 2: FIX-021
+nov 13, 2026 12:18:18 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:18:18 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 3: FIX-022
+nov 13, 2026 12:18:18 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:18:18 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Referencia inexistente en la fila 4
+nov 13, 2026 12:18:18 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El usuario, espacio o categoría no existe.
+nov 13, 2026 12:18:18 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Importación de Excel finalizada.
+nov 13, 2026 12:19:48 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 2: FIX-021
+nov 13, 2026 12:19:48 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:19:48 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 3: FIX-022
+nov 13, 2026 12:19:48 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:19:48 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Referencia inexistente en la fila 4
+nov 13, 2026 12:19:48 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El usuario, espacio o categoría no existe.
+nov 13, 2026 12:19:48 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Incidencia insertada correctamente: FIX-024
+nov 13, 2026 12:19:48 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Incidencia importada correctamente: FIX-024
+nov 13, 2026 12:19:48 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Importación de Excel finalizada.
+nov 13, 2026 12:21:38 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 2: FIX-021
+nov 13, 2026 12:21:38 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:21:38 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 3: FIX-022
+nov 13, 2026 12:21:38 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:21:38 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Referencia inexistente en la fila 4
+nov 13, 2026 12:21:38 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El usuario, espacio o categoría no existe.
+nov 13, 2026 12:21:38 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Error al importar la fila 5: La fecha no tiene un formato válido.
+nov 13, 2026 12:21:38 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: La fecha no tiene un formato válido.
+nov 13, 2026 12:21:38 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Importación de Excel finalizada.
+nov 13, 2026 12:24:24 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 2: FIX-021
+nov 13, 2026 12:24:24 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:24:24 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Código duplicado en la fila 3: FIX-022
+nov 13, 2026 12:24:24 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El código ya existe.
+nov 13, 2026 12:24:24 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Referencia inexistente en la fila 4
+nov 13, 2026 12:24:24 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: El usuario, espacio o categoría no existe.
+nov 13, 2026 12:24:24 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Error al importar la fila 5: La fecha no tiene un formato válido.
+nov 13, 2026 12:24:24 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.lang.Exception: La fecha no tiene un formato válido.
+nov 13, 2026 12:24:24 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Incidencia insertada correctamente: FIX-025
+nov 13, 2026 12:24:24 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Incidencia importada correctamente: FIX-025
+nov 13, 2026 12:24:24 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Importación de Excel finalizada.
+nov 13, 2026 12:26:36 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Error al generar el documento Word.
+nov 13, 2026 12:26:36 P. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.io.FileNotFoundException: informe_incidencias.docx (El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso)
+nov 13, 2026 12:30:43 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Documento Word generado correctamente.
+nov 13, 2026 12:32:31 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Documento Word generado correctamente.
+nov 13, 2026 12:34:00 P. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Documento Word generado correctamente.
+nov 16, 2026 9:51:41 A. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Rol importado correctamente: PRUEBA_EXCEL
+nov 16, 2026 9:55:52 A. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Usuario importado correctamente: pruebaexcel@fixitcampus.com
+nov 16, 2026 9:59:24 A. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: Error durante la importación de espacios.
+nov 16, 2026 9:59:24 A. M. com.fixitcampus.logs.GestorLogs registrarError
+SEVERE: java.sql.SQLSyntaxErrorException: (conn=112) Unknown column 'descripcion' in 'field list'
+nov 16, 2026 10:01:55 A. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Espacio importado correctamente: Espacio Prueba Excel
+nov 16, 2026 10:11:08 A. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Categoría importada correctamente: Prueba Excel
+nov 16, 2026 10:13:46 A. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Comentario importado para la incidencia 1
+nov 16, 2026 10:18:41 A. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Asignación importada para la incidencia 1
+nov 16, 2026 10:20:38 A. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Foto importada para la incidencia 1
+nov 16, 2026 10:25:27 A. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Proveedor importado correctamente: Proveedor  Prueba Excel
+nov 16, 2026 10:31:02 A. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Factura importada correctamente: FAC-PRUEBA-001
+nov 16, 2026 10:36:37 A. M. com.fixitcampus.logs.GestorLogs registrarInfo
+INFO: Documento Word generado correctamente.
